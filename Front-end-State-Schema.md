@@ -1,38 +1,63 @@
 ```{
   entities: {
     users: {
-      5: {
-        id: 5,
-        username: "noteman",
-        email: "noteman@gmail.com"
+      2: {
+        id: 2,
+        username: "awesomesauce",
+        email: "awesomesauce@gmail.com",
+        vip: false
       }
     },
-    notebooks: {
-      90: {
-        id: 90,
-        name: "Important Plans",
-        userId: 5
-      }
-    },
-    notes: {
-      1: {
-        id: 1,
-        title: "Attack at dawn",
-        body: "One if by land, two if by sea"
-        notebookId: 90
-      }
-    },
-    noteTags: {
-      101: {
-        id: 101,
-        noteId: 1,
-        tagId: 20
+    restaurants: {
+      20: {
+        id: 20,
+        name: "The Joint",
+        streetAddress: "123 Awesome Lane",
+        City: "San Francisco",
+        State: "California",
+        Country: "United States of America",
+        dressCode: "formal",
+        userId: 3,
       }
     },
     tags: {
+      1: {
+        id: 1,
+        tag: "Italian",
+        cuisine: true
+      }
+    },
+    restaurantTags: {
+      2: {
+        id: 2,
+        tag_id: 1,
+        restaurant_id: 3
+      }
+    },
+    reservations: {
       20: {
         id: 20,
-        name: "IMPORTANT"
+        reservation: "Wed Feb 20 2018 22:26:23 GMT-0800",
+        num_people: 4,
+        restaurant_id: 1,
+        user_id: 3
+      }
+    },
+    userSavedRestaurants: {
+      22: {
+        id: 22,
+        restaurant_id: 1,
+        user_id: 3
+      }
+    },
+    restaurantMenu: {
+      25: {
+        id: 25,
+        mealtime: "Lunch",
+        category: "Salads",
+        title: "Cobb Salad",
+        Price: 8.95,
+        restaurant_id: 1
       }
     }
   },
