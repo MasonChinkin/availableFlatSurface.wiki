@@ -1,7 +1,4 @@
-# `Users`
 ## `Users`
-### `Users`
-`Users`
 
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
@@ -35,7 +32,7 @@
 | user_id         | integer   | not null, foreign_key |
 
 
-`user_restaurant_reviews`
+## `user_restaurant_reviews`
 
 | column_name     | data_type | details              |
 |-----------------|----------|-----------------------|
@@ -50,7 +47,7 @@
 | user_id         | integer  | not null, foreign_key |
 
 
-`user_reservations`
+## `user_reservations`
 
 | column_name   | data_type | details               |
 |---------------|-----------|-----------------------|
@@ -64,7 +61,7 @@
 | user_id       | integer   | not null, foreign_key |
 
 
-`user_saved_restaurants`
+## `user_saved_restaurants`
 
 | column_name   | data_type | details               |
 |---------------|-----------|-----------------------|
@@ -72,7 +69,7 @@
 | restaurant_id | integer   | not null, foreign_key |
 | user_id       | integer   | not null, foriegn_key |
 
-`restaurant_cuisines`
+## `restaurant_cuisines`
 
 | column_name   | data_type | details                      |
 |---------------|-----------|------------------------------|
@@ -81,7 +78,7 @@
 | restaurant_id | integer   | not null, foreign_key        |
 
 
-`restaurant_additional_tags`
+## `restaurant_additional_tags`
 
 | column_name     | data_type | details                      |
 |-----------------|-----------|------------------------------|
@@ -90,7 +87,7 @@
 | restaurant_id   | integer   | not null, foreign_key        |
 
 
-`restaurant_menu`
+## `restaurant_menu`
 
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
