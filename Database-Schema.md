@@ -16,6 +16,7 @@
 | column_name     | data_type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary_key |
+| name            | string    | not null              |
 | description     | text      |                       |
 | cost            | integer   |                       |
 | street_address  | string    | not null              |
