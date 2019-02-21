@@ -45,6 +45,22 @@
 
 * `cuisine` boolean will be used to place tags in the appropriate section of restaurant show pages. Non-cuisine tags would include "wheelchair acceccible, family friendly, etc."
 
+## `reservations`
+
+| column_name   | data_type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary_key |
+| reservation   | datetime  | not null              |
+| num_people    | integer   | not null              |
+| notes         | text      |                       |
+| canceled      | boolean   |                       |
+| canceled_at   | datetime  |                       |
+| restaurant_id | integer   | not null, foreign_key |
+| user_id       | integer   | not null, foreign_key |
+
+* `restaurant_id` references `restaurants` table
+* `user_id` references `users` table
+
 ## `user_restaurant_reviews`
 
 | column_name     | data_type | details              |
