@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
@@ -10,7 +10,7 @@
 | vip             | boolean   | not null                  |
 
 
-## `Restaurants`
+## `restaurants`
 
 | column_name     | data_type | details               |
 |-----------------|-----------|-----------------------|
@@ -31,6 +31,7 @@
 | parking_details | string    |                       |
 | user_id         | integer   | not null, foreign_key |
 
+* `user_id` references creator/admin of restaurant page
 
 ## `user_restaurant_reviews`
 
@@ -46,6 +47,8 @@
 | restaurant_id   | integer  | not null, foreign_key |
 | user_id         | integer  | not null, foreign_key |
 
+* `restaurant_id` references `restaurants` table
+* `user_id` references `users` table
 
 ## `user_reservations`
 
@@ -60,6 +63,7 @@
 | restaurant_id | integer   | not null, foreign_key |
 | user_id       | integer   | not null, foreign_key |
 
+* 
 
 ## `user_saved_restaurants`
 
