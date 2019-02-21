@@ -1,4 +1,6 @@
-# Users
+# `Users`
+## `Users`
+### `Users`
 
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
