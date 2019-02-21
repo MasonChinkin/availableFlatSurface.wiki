@@ -13,7 +13,7 @@
 
 | column_name     | data_type | details               |
 |-----------------|-----------|-----------------------|
-| id              | integer   | not null, indexed     |
+| id              | integer   | not null, primary_key |
 | description     | text      |                       |
 | cost            | integer   |                       |
 | street_address  | string    | not null              |
@@ -32,7 +32,7 @@
 
 `user_restaurant_reviews`
 
-| column_name     | datatype | details               |
+| column_name     | data_type | details              |
 |-----------------|----------|-----------------------|
 | id              | integer  | not null, primary_key |
 | overall_rating  | integer  | not null, out of 5    |
@@ -46,14 +46,48 @@
 
 `user_reservations`
 
+| column_name   | data_type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary_key |
+| reservation   | datetime  | not null              |
+| num_people    | integer   | not null              |
+| notes         | text      |                       |
+| canceled      | boolean   |                       |
+| canceled_at   | datetime  |                       |
+| restaurant_id | integer   | not null, foreign_key |
+| user_id       | integer   | not null, foreign_key |
 
 `user_saved_restaurants`
 
+| column_name   | data_type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary_key |
+| restaurant_id | integer   | not null, foreign_key |
+| user_id       | integer   | not null, foriegn_key |
 
 `restaurant_cuisines`
 
+| column_name   | data_type | details                      |
+|---------------|-----------|------------------------------|
+| id            | integer   | not null, primary_key        |
+| cuisine       | string    | not null, selected from list |
+| restaurant_id | integer   | not null, foreign_key        |
 
 `restaurant_additional_tags`
 
+| column_name     | data_type | details                      |
+|-----------------|-----------|------------------------------|
+| id              | integer   | not null, primary_key        |
+| additional_attr | string    | not null, selected from list |
+| restaurant_id   | integer   | not null, foreign_key        |
 
 `restaurant_menu`
+
+| column_name   | data_type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary_key          |
+| mealtime      | string    | not null, breakfast/etc        |
+| category      | string    | not null, pizza/salad/etc      |
+| title         | string    | not null, cheese/pepperoni/etc |
+| price         | float     | not null                       |
+| restaurant_id | integer   | not null, foreign_key          |
