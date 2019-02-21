@@ -9,6 +9,7 @@
 | session_token   | string    | not null, indexed, unique |
 | vip             | boolean   | not null                  |
 
+* `vip` users have a "vip" badge on their profile picture
 
 ## `restaurants`
 
@@ -32,6 +33,16 @@
 | user_id         | integer   | not null, foreign_key |
 
 * `user_id` references creator/admin of restaurant page
+
+## `tags`
+
+| column_name   | data_type | details                      |
+|---------------|-----------|------------------------------|
+| id            | integer   | not null, primary_key        |
+| tag           | string    | not null                     |
+| cuisine       | boolean   | not null                     |
+
+* `cuisine` boolean will be used to place tags in the appropriate section of restaurant show pages. Non-cuisine tags would include "wheelchair acceccible, family friendly, etc."
 
 ## `user_restaurant_reviews`
 
@@ -63,7 +74,8 @@
 | restaurant_id | integer   | not null, foreign_key |
 | user_id       | integer   | not null, foreign_key |
 
-* 
+* `restaurant_id` references `restaurants` table
+* `user_id` references `users` table
 
 ## `user_saved_restaurants`
 
@@ -73,23 +85,19 @@
 | restaurant_id | integer   | not null, foreign_key |
 | user_id       | integer   | not null, foriegn_key |
 
-## `restaurant_cuisines`
+* `restaurant_id` references `restaurants` table
+* `user_id` references `users` table
+
+## `restaurant_tags`
 
 | column_name   | data_type | details                      |
 |---------------|-----------|------------------------------|
 | id            | integer   | not null, primary_key        |
-| cuisine       | string    | not null, selected from list |
+| tag_id        | integer   | not null, foreign_key        |
 | restaurant_id | integer   | not null, foreign_key        |
 
-
-## `restaurant_additional_tags`
-
-| column_name     | data_type | details                      |
-|-----------------|-----------|------------------------------|
-| id              | integer   | not null, primary_key        |
-| additional_attr | string    | not null, selected from list |
-| restaurant_id   | integer   | not null, foreign_key        |
-
+* `tag_id` references `tags` table
+* `restaurant_id` references `restaurants` table
 
 ## `restaurant_menu`
 
@@ -101,3 +109,5 @@
 | title         | string    | not null, cheese/pepperoni/etc |
 | price         | float     | not null                       |
 | restaurant_id | integer   | not null, foreign_key          |
+
+* `restaurant_id` references `restaurants` table
