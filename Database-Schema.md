@@ -62,7 +62,7 @@
 * `restaurant_id` references `restaurants` table
 * `user_id` references `users` table
 
-## `user_reservations`
+## `reservations`
 
 | column_name   | data_type | details               |
 |---------------|-----------|-----------------------|
