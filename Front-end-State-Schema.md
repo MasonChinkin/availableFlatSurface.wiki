@@ -64,9 +64,8 @@
   ui: {
     loading: true/false
     theme: dark/light (bonus)
-    modal: null/deleteNote/encryptNote (bonus)
+    modal: confirmReservation/confirmCancellation
     fullscreen: true/false
-    selectedNoteId: 5/null
   },
   errors: {
     login: ["Invalid credentials"]
