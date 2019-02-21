@@ -1,4 +1,4 @@
-`Users`
+#`Users`
 
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
@@ -9,7 +9,8 @@
 | session_token   | string    | not null, indexed, unique |
 | vip             | boolean   | not null                  |
 
-`Restaurants`
+
+##`Restaurants`
 
 | column_name     | data_type | details               |
 |-----------------|-----------|-----------------------|
@@ -30,6 +31,7 @@
 | parking_details | string    |                       |
 | user_id         | integer   | not null, foreign_key |
 
+
 `user_restaurant_reviews`
 
 | column_name     | data_type | details              |
@@ -44,6 +46,7 @@
 | restaurant_id   | integer  | not null, foreign_key |
 | user_id         | integer  | not null, foreign_key |
 
+
 `user_reservations`
 
 | column_name   | data_type | details               |
@@ -56,6 +59,7 @@
 | canceled_at   | datetime  |                       |
 | restaurant_id | integer   | not null, foreign_key |
 | user_id       | integer   | not null, foreign_key |
+
 
 `user_saved_restaurants`
 
@@ -73,6 +77,7 @@
 | cuisine       | string    | not null, selected from list |
 | restaurant_id | integer   | not null, foreign_key        |
 
+
 `restaurant_additional_tags`
 
 | column_name     | data_type | details                      |
@@ -80,6 +85,7 @@
 | id              | integer   | not null, primary_key        |
 | additional_attr | string    | not null, selected from list |
 | restaurant_id   | integer   | not null, foreign_key        |
+
 
 `restaurant_menu`
 
