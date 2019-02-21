@@ -1,4 +1,4 @@
-#Users
+# Users
 
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
@@ -10,7 +10,7 @@
 | vip             | boolean   | not null                  |
 
 
-##`Restaurants`
+## `Restaurants`
 
 | column_name     | data_type | details               |
 |-----------------|-----------|-----------------------|
