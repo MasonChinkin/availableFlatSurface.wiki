@@ -2,7 +2,7 @@ This is a list of my primary "Minimal Viable Product" features and any bonus fea
 
 ## Primary MPVs
 
-1. User Auth
+### 1. User Auth
 * User can sign up, sign in, and log out
 * Auth and Protected react-routes enforce what components are visible based on logged_in boolean
 
