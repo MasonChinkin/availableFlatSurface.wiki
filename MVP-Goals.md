@@ -21,6 +21,8 @@ This clone of openTable will allow users to create, search for, view, and make r
 * One review per restaurant for each user, then they see an edit/delete review option.
 
 ### 6. Saved Restaurants (Mar 7)
+* Saved restaurants render the heart button as full and will be listed in the saved tab of profile
+
 ### 7. Production README (Mar 7 - 8)
 
 ## Bonus Goals
