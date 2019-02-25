@@ -8,8 +8,7 @@
 
 ### Reservations
 * `POST /api/users/:id/reservations` - add reservations
-* `PATCH /api/users/:id/reservations/:res_id` - edit reservation
-* `PATCH /api/users/:id/reservations/:res_id` - cancel reservation (does not delete it)
+* `PATCH /api/users/:id/reservations/:res_id` - edit or cancel reservation, canceling does not delete row
 
 ### Saved Restaurants
 * `GET /api/users/:id/saved-restaurants` - see all saved restaurants
