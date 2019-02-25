@@ -30,24 +30,24 @@
     restaurantTags: {
       2: {
         id: 2,
-        tag_id: 1,
-        restaurant_id: 3
+        tagId: 1,
+        restaurantId: 3
       }
     },
     reservations: {
       20: {
         id: 20,
         reservation: "Wed Feb 20 2018 22:26:23 GMT-0800",
-        num_people: 4,
-        restaurant_id: 1,
-        user_id: 3
+        numPeople: 4,
+        restaurantId: 1,
+        userId: 3
       }
     },
     userSavedRestaurants: {
       22: {
         id: 22,
-        restaurant_id: 1,
-        user_id: 3
+        restaurantId: 1,
+        userId: 3
       }
     },
     restaurantMenu: {
@@ -57,18 +57,17 @@
         category: "Salads",
         title: "Cobb Salad",
         Price: 8.95,
-        restaurant_id: 1
+        restaurantId: 1
       }
     }
   },
   ui: {
-    loading: true/false
-    theme: dark/light (bonus)
+    loading: true/false,
     modal: confirmReservation/confirmCancellation
-    fullscreen: true/false
   },
   errors: {
-    login: ["Invalid credentials"]
+    login: ["Invalid credentials"],
+    formSubmit: ["Please complete required fields"]
   },
   session: {
     currentUserId: 5 
