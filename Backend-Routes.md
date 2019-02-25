@@ -8,13 +8,13 @@
 
 ### Reservations
 * `POST /api/users/:id/reservations` - add reservations
-* `PATCH /api/users/:id/reservations/:resId` - edit reservation
-* `PATCH /api/users/:id/reservations/:resId` - cancel reservation (does not delete it)
+* `PATCH /api/users/:id/reservations/:res_id` - edit reservation
+* `PATCH /api/users/:id/reservations/:res_id` - cancel reservation (does not delete it)
 
 ### Saved Restaurants
 * `GET /api/users/:id/saved-restaurants` - see all saved restaurants
 * `POST /api/users/:id/saved-restaurants` - add restaurant to saved restaurants
-* `DELETE /api/users/:id/reservations/:resId` - removed restaurant to saved restaurants
+* `DELETE /api/users/:id/reservations/:res_id` - removed restaurant to saved restaurants
 
 ### Session
 * `POST /api/session` - log in
