@@ -3,25 +3,25 @@ This clone of openTable will allow users to create, search for, view, and make r
 ## Primary MPVs
 
 ### 1. User Auth (Feb 27-28)
-* User can sign up, sign in, edit account, and log out using Create, Read, Update, and Delete (CRUD).
+* User can sign up, sign in, view profile, edit account, and log out using Create, Read, Update, and Delete (CRUD).
 * Auth and Protected react-routes enforce what components are visible based on logged_in boolean
 
-### 2. Hosted on Heroku (Feb 28-Mar1)
+### 2. Hosted on Heroku (Feb 28 - Mar1)
 
-### 3. Create and search for restaurants (Mar 1-3)
+### 3. Create and search for restaurants (Mar 1 - 3)
 * Use partial to keep Create and Edit form code DRY
 * Restaurants have an admin user who can see an edit button on the restaurant show page
 * Google Maps integration
 
-### 4. Reservations (Mar 4-5)
+### 4. Reservations (Mar 4 - 5)
 * Current and past reservations will be stored in the same database
 * Canceled reservations persist with a canceled boolean set to true
 
-### 5. Ratings/reviews (Mar 5-6)
+### 5. Ratings/reviews (Mar 5 - 6)
 * One review per restaurant for each user, then they see an edit/delete review option.
 
 ### 6. Saved Restaurants (Mar 7)
-### 7. Production README (Mar 7-8)
+### 7. Production README (Mar 7 - 8)
 
 ## Bonus Goals
 
