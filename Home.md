@@ -7,3 +7,5 @@ Hello! I am building this clone of openTable for my full stack App Academy proje
 * [Front-end State Schema](https://github.com/MasonChinkin/availableFlatSurface/wiki/Front-end-State-Schema)
 
 * [MVP Goals](https://github.com/MasonChinkin/availableFlatSurface/wiki/MVP-Goals)
+
+* [Frontend Routes and Components](https://github.com/MasonChinkin/availableFlatSurface/wiki/Frontend-Routes-and-Components)
