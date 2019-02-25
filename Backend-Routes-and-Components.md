@@ -1,6 +1,6 @@
 ## Frontend Routes
 
-### Components
+### Component structure
 * Root
   * App
     * Nav Bar
@@ -23,7 +23,7 @@ The following routes, defined in App, will render components between `NavBar` an
   * `SessionForm`
 
 * `/search`
-  * `CompactResSearchForm`
+  * `OneLineResSearchForm`
   * `FilterSideBar`
   * `SearchResults`
     * `SearchResultItem`
@@ -40,3 +40,22 @@ The following routes, defined in App, will render components between `NavBar` an
       * `ReservationListItem`
   * `/user/:id/account-details`
     * `SessionForm`, edit version
+
+* `/restaurant/new`
+  * `RestaurantForm`
+
+* `/restaurant/:id/edit`
+  * `RestaurantForm`
+
+* `/restaurant/:id`, defaults to `/user/:id/reservations`
+  * `RestaurantHashTabs`
+  * `RestaurantSummary`
+  * `MakeReservation`
+  * `RestaurantDetails`
+  * `Photos`
+  * `Menu`
+  * `Reviews`
+    * `ReviewSummary`
+    * `ReviewList`
+      * `ReviewListItem`
+  * `NewsletterSignUp`
