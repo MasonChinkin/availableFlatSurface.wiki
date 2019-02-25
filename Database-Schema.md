@@ -33,7 +33,7 @@
 | parking_details | string    |                       |
 | user_id         | integer   | not null, foreign_key |
 
-* `user_id` references creator/admin of restaurant page
+* Restaurants belong to a `user_id`, makes user creator/admin of restaurant page
 
 ## `tags`
 
@@ -58,8 +58,9 @@
 | restaurant_id | integer   | not null, foreign_key, indexed |
 | user_id       | integer   | not null, foreign_key, indexed |
 
-* `restaurant_id` references `restaurants` table
-* `user_id` references `users` table
+* Reservations belong to `restaurant_id` and `user_id`
+* `restaurant_id` has many reservations
+* `user_id` has many reservations
 
 ## `user_restaurant_reviews`
 
@@ -75,8 +76,10 @@
 | restaurant_id   | integer  | not null, foreign_key, indexed |
 | user_id         | integer  | not null, foreign_key, indexed |
 
-* `restaurant_id` references `restaurants` table
-* `user_id` references `users` table
+* Reviews belong to `restaurant_id` and `user_id`
+* `restaurant_id` has many reviews
+* `user_id` has many reviews
+* Index pair [`user_id`, `restaurant_id`], unique: true
 
 ## `user_saved_restaurants`
 
@@ -100,7 +103,7 @@
 * `tag_id` references `tags` table
 * `restaurant_id` references `restaurants` table
 
-## `restaurant_menu`
+## `restaurant_menu_item`
 
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
@@ -111,4 +114,5 @@
 | price         | float     | not null                       |
 | restaurant_id | integer   | not null, foreign_key, indexed |
 
-* `restaurant_id` references `restaurants` table
+* Menu belongs to `restaurant_id`
+* `restaurant_id` has many menu items
