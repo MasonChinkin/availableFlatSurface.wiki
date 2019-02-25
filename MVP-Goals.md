@@ -1,4 +1,4 @@
-This is a list of my primary "Minimal Viable Product" features and any bonus features I hope to include.
+This clone of openTable will allow users to create, search for, view, and make reservations at restaurants.
 
 ## Primary MPVs
 
