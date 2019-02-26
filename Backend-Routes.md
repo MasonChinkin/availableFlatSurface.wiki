@@ -8,7 +8,7 @@
 * `PATCH /api/users/:id` - returns user info for profile account details
 
 ### Reservations
-* `POST /api/users/:id/reservations` - add reservations
+* `POST /api/reservations` - add reservations
 * `PATCH /api/reservations/:res_id` - edit or cancel reservation, canceling does not delete row
 
 ### Saved Restaurants
