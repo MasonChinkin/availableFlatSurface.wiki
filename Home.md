@@ -4,7 +4,7 @@ Hello! I am building this clone of openTable for my full stack App Academy proje
 
 * [Database Schema](https://github.com/MasonChinkin/availableFlatSurface/wiki/Database-Schema)
 
-* [Front-end State Schema](https://github.com/MasonChinkin/availableFlatSurface/wiki/Front-end-State-Schema)
+* [Front-end State Schema](https://github.com/MasonChinkin/availableFlatSurface/wiki/Sample-State)
 
 * [MVP Goals](https://github.com/MasonChinkin/availableFlatSurface/wiki/MVP-Goals)
 
