@@ -35,7 +35,7 @@
 
 * Restaurants belong to a `user_id`, makes user creator/admin of restaurant page
 
-## `tags`
+## `tags` (Bonus)
 
 | column_name   | data_type | details                      |
 |---------------|-----------|------------------------------|
@@ -62,7 +62,7 @@
 * `restaurant_id` has many reservations
 * `user_id` has many reservations
 
-## `user_restaurant_reviews`
+## `reviews`
 
 | column_name     | data_type | details              |
 |-----------------|----------|-----------------------|
@@ -103,7 +103,7 @@
 * `tag_id` references `tags` table
 * `restaurant_id` references `restaurants` table
 
-## `restaurant_menu_item`
+## `restaurant_menu_item` (Bonus)
 
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
