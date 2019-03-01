@@ -19,10 +19,7 @@
 | name            | string    | not null, indexed     |
 | description     | text      |                       |
 | cost            | integer   |                       |
-| street_address  | string    | not null              |
-| city            | string    | not null              |
-| state           | string    |                       |
-| country         | string    | not null              |
+| address         | string    | not null              |
 | email           | string    |                       |
 | phone           | string    |                       |
 | website         | string    |                       |
