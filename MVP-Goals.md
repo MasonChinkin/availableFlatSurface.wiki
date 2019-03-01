@@ -14,6 +14,7 @@ This clone of openTable will allow users to create, search for, view, and make r
 * Google Maps integration
 
 ### 4. Reservations (Mar 4 - 5)
+* Profile page
 * Current and past reservations will be stored in the same database
 * Canceled reservations persist with a canceled boolean set to true
 
