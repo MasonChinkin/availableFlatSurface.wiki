@@ -8,7 +8,7 @@ This clone of openTable will allow users to create, search for, view, and make r
 
 ### 2. Hosted on Heroku (Feb 28 - Mar1)
 
-### 3. Create and search for restaurants (Mar 1 - 3)
+### 3. Search for restaurants (Mar 1 - 3)
 * Use partial to keep Create and Edit form code DRY
 * Restaurants have an admin user who can see an edit button on the restaurant show page
 * Google Maps integration
