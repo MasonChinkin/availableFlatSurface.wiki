@@ -40,8 +40,8 @@
       }
     },
   ui: {
-    loading: true/false,
-    modal: confirmReservation/confirmCancellation
+    dropDown: true/false,
+    SearchCalendar: true/false,
   },
   errors: {
     login: ["Invalid credentials"],
