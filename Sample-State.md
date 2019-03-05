@@ -48,7 +48,8 @@
     formSubmit: ["Please complete required fields"]
   },
   session: {
-    currentUserId: 5 
+    currentUserId: 5,
+    name: Carol Danvers
   }
 }
 ```
