@@ -6,7 +6,9 @@
         id: 2,
         username: "awesomesauce",
         email: "awesomesauce@gmail.com",
-        vip: false
+        vip: false,
+        reservations: [1,2,5,7],
+        savedRestaurants: [3,5,6]
       }
     },
     restaurants: {
@@ -19,20 +21,6 @@
         Country: "United States of America",
         dressCode: "formal",
         userId: 3,
-      }
-    },
-    tags: {
-      1: {
-        id: 1,
-        tag: "Italian",
-        cuisine: true
-      }
-    },
-    restaurantTags: {
-      2: {
-        id: 2,
-        tagId: 1,
-        restaurantId: 3
       }
     },
     reservations: {
@@ -51,17 +39,6 @@
         userId: 3
       }
     },
-    restaurantMenu: {
-      25: {
-        id: 25,
-        mealtime: "Lunch",
-        category: "Salads",
-        title: "Cobb Salad",
-        Price: 8.95,
-        restaurantId: 1
-      }
-    }
-  },
   ui: {
     loading: true/false,
     modal: confirmReservation/confirmCancellation
