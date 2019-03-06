@@ -67,7 +67,7 @@
 | overall_rating  | integer  | not null, out of 5    |
 | food_rating     | integer  | not null, out of 5    |
 | service_rating  | integer  | not null, out of 5    |
-| anbience_rating | integer  | not null, out of 5    |
+| ambience_rating | integer  | not null, out of 5    |
 | body            | text     | not null              |
 | helpful_count   | integer  | not null, increments  |
 | restaurant_id   | integer  | not null, foreign_key, indexed |
