@@ -1,6 +1,6 @@
 Hello! I am building this clone of openTable for my full stack App Academy project. Below are links to the clone and my design documentation.
 
-* [availableFlatSurface (WIP!)](https://available-flat-surface.herokuapp.com/#/)
+* [availableFlatSurface](https://available-flat-surface.herokuapp.com/#/)
 
 * [Database Schema](https://github.com/MasonChinkin/availableFlatSurface/wiki/Database-Schema)
 
